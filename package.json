@@ -1,0 +1,63 @@
+{
+  "name": "depthue",
+  "version": "0.1.0",
+  "description": "Fix, change and check 3D models from a terminal or an AI agent (MCP server), on the Depthue Studio engine. Runs locally, makes no network calls.",
+  "type": "module",
+  "bin": {
+    "depthue": "dist/depthue.mjs"
+  },
+  "files": [
+    "dist/depthue.mjs",
+    "dist/manifold.wasm",
+    "dist/fonts",
+    "dist/THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "llms.txt",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://depthue.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Depthue/depthue.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Depthue/depthue/issues"
+  },
+  "keywords": [
+    "3d-printing",
+    "stl",
+    "3mf",
+    "mesh-repair",
+    "mcp",
+    "mcp-server",
+    "cli",
+    "hollow",
+    "manifold",
+    "gridfinity"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --import tsx test/test-agent.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "@types/node": "20.19.43",
+    "@types/opentype.js": "1.3.10",
+    "@types/three": "0.186.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.3",
+    "manifold-3d": "3.5.4",
+    "opentype.js": "2.0.0",
+    "qrcode-generator": "2.0.4",
+    "three": "0.186.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "zod": "4.6.5"
+  }
+}

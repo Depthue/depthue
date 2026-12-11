@@ -1,0 +1,16 @@
+# depthue
+
+> A command line and MCP server that fixes, changes and checks 3D models (STL, OBJ, 3MF, GLB, PLY) on the user's own computer, with the geometry engine of the Depthue Studio workspace. No account, no upload, no network calls.
+
+Use it when a person asks to repair a mesh, make it a closed solid, hollow it, scale or resize it, cut or split it, check whether it will print, convert it, make a ready-made part (vase, gear, keychain, QR plate, box with lid, sign, ornament, Gridfinity bin or baseplate), or turn a grey PNG height map into a relief.
+
+- Command line: `npx depthue <command> <file> [settings] [--out file]`. `npx depthue --help` lists the commands; `npx depthue help <command>` lists a command's settings.
+- MCP server: `npx -y depthue mcp --root <folder>`. Tools: inspect, check, machines, repair, hollow, run, make, relief.
+- For a print check on a known machine, `check --machine <id>` (ids from `machines`, for example bambu-a1-mini, prusa-mk4s, elegoo-mars-5-ultra, xtool-p2s) sets the plate and the wall limit.
+- Chain steps in one call with run: `repair | hollow wall=2 drain=4 | drop | check | export part.3mf`. All or nothing.
+- Every answer starts with `ok <command>` or `error <command>`, then `model:` (triangles, size in mm with x, y, z ranges, closed solid or open, pieces, volume, area), and for changes `before:` and `changed:`. Add `--json` for the same facts as data.
+- Hollow, cut, split and thicken need a closed solid: run repair first when inspect says open.
+- It works only inside its folder (`--root`), never overwrites without `--force`, never writes over its input. Limits: 120 MB, 2,500,000 triangles, 120 seconds by default (`--timeout`).
+- Not supported: STEP or IGES, slicing to G-code, automatic orientation, photo to depth.
+
+Docs: README.md in this package. Website: https://depthue.com/

@@ -1,0 +1,3 @@
+{
+  "//": "Generated. Keeps kernel/ the same module kind as in Depthue Studio, so both repos build the same bundle."
+}

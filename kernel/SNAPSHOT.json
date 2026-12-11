@@ -1,0 +1,218 @@
+{
+  "generatedFrom": "Depthue Studio",
+  "commit": "d648e17d8f2be49945015731fe056445f9001bb6",
+  "uncommittedChanges": false,
+  "note": "Generated. Do not edit files in kernel/: they are replaced on every export.",
+  "files": [
+    {
+      "path": "kernel/lib/cad-step.ts",
+      "from": "stub for src/lib/cad-step.ts",
+      "sha256": "979e5a959ae644886729dd45b106de00400e7de2ba1d597d5147c503da91c85f"
+    },
+    {
+      "path": "kernel/lib/dxf-write.ts",
+      "from": "src/lib/dxf-write.ts",
+      "sha256": "56d835bcbe8e2753e59cc1bbd0f49a60aa7f3a3f95d57ce0b099b97bb2b2a172"
+    },
+    {
+      "path": "kernel/lib/extrude.ts",
+      "from": "src/lib/extrude.ts",
+      "sha256": "ece056ca281f04c90e740f639d717b8d76f47fc3b96dd328af8cc1a860a8d8eb"
+    },
+    {
+      "path": "kernel/lib/mesh-export.ts",
+      "from": "src/lib/mesh-export.ts",
+      "sha256": "e26f784c1bf6eccc8f9e2ba4552782bb932f3847479227d5498fc27702cd6c79"
+    },
+    {
+      "path": "kernel/lib/mesh-repair.ts",
+      "from": "src/lib/mesh-repair.ts",
+      "sha256": "a5e57b55c1e6fbbdfdf40cd64fa10657b2d303f1a7517227bb5a034afcdaf42a"
+    },
+    {
+      "path": "kernel/lib/mesh.ts",
+      "from": "src/lib/mesh.ts",
+      "sha256": "995f2c79d38fdd2faa5794863233ed85f7cf6ccab5937d11a7344097615b2689"
+    },
+    {
+      "path": "kernel/lib/slice.ts",
+      "from": "src/lib/slice.ts",
+      "sha256": "e856dc82c7c97738a560b48c13526c0b2f9ac724982c4117f1e3bdc37e7ccd05"
+    },
+    {
+      "path": "kernel/lib/studio/analysis.ts",
+      "from": "src/lib/studio/analysis.ts",
+      "sha256": "f99d9a67fa7a39644185388756c383af2fc48ae330c82ad032108639cd200366"
+    },
+    {
+      "path": "kernel/lib/studio/document.ts",
+      "from": "src/lib/studio/document.ts",
+      "sha256": "630bdf5db03c3e0b14e9d5974713bebe0ca976a63d0d69bf3cf1cc999c4b89ee"
+    },
+    {
+      "path": "kernel/lib/studio/files.ts",
+      "from": "src/lib/studio/files.ts",
+      "sha256": "340791e7c9de0880435c71307f1593fb31eb7e97df5e46fbb6831e842310c39e"
+    },
+    {
+      "path": "kernel/lib/studio/fonts.ts",
+      "from": "src/lib/studio/fonts.ts",
+      "sha256": "c11bcb6dc4eaaf266a7c386594eb0c1e7fa1c2175cc0c2e2162c821f33577e0b"
+    },
+    {
+      "path": "kernel/lib/studio/generators.ts",
+      "from": "src/lib/studio/generators.ts",
+      "sha256": "556862f6436dbcb568a5c35d21fc1dbb020273084c1c55147f33346fef32dbbd"
+    },
+    {
+      "path": "kernel/lib/studio/geometry.ts",
+      "from": "src/lib/studio/geometry.ts",
+      "sha256": "b01f4d9a9be105c7e793339311b619c1a74150c31b008ba710e643fdf7d640ec"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/analyze.ts",
+      "from": "src/lib/studio/kernel/analyze.ts",
+      "sha256": "06ff9f8838649cee4a94c97f7ab37dd75a4eb978459eef9e0aeff5f40c325cf0"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/deform.ts",
+      "from": "src/lib/studio/kernel/deform.ts",
+      "sha256": "42ff19a8555611faa6a42add074ee24046779c13729a6acac864291fd6c2c0a8"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/evaluate.ts",
+      "from": "src/lib/studio/kernel/evaluate.ts",
+      "sha256": "e451798c2af68822e4d64a3ea3c72e263132266d6c4c102edfe458d98c44eed8"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/export.ts",
+      "from": "src/lib/studio/kernel/export.ts",
+      "sha256": "6000d4a62b49ec30c2b031c01d92fb7f7a42b55f5fce41d6d2e9f249725b336c"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/box.ts",
+      "from": "src/lib/studio/kernel/generators/box.ts",
+      "sha256": "0c4361cd7f405425db9c58ab0b2e6938c53f99bbd85def2c859e9184dd9d7b2b"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/gear.ts",
+      "from": "src/lib/studio/kernel/generators/gear.ts",
+      "sha256": "e9d1780dd01495d8d545142294c0ec7b77bd12a0a10655002188d024447458ae"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/gridfinity-spec.ts",
+      "from": "src/lib/studio/kernel/generators/gridfinity-spec.ts",
+      "sha256": "11789dfa601068ae32e3e73c145a70311d936b9a3c371559101774d1b52b76ea"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/gridfinity.ts",
+      "from": "src/lib/studio/kernel/generators/gridfinity.ts",
+      "sha256": "383ab2232fe25f0b7ebcbf7f2a189668517b114b11499a73d5433e3e1c7839c1"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/index.ts",
+      "from": "src/lib/studio/kernel/generators/index.ts",
+      "sha256": "75bb10797c286c5e3ea197fd29b07d2ef83214973cd42c640c3b34b4de497ce6"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/keychain.ts",
+      "from": "src/lib/studio/kernel/generators/keychain.ts",
+      "sha256": "4540ab5f43069fc23277a01c836c418228d9b9844676ffe9ab72c84d1b63c43d"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/ornament.ts",
+      "from": "src/lib/studio/kernel/generators/ornament.ts",
+      "sha256": "5367333bac8f4219e76c935f73bfd556641ae82ee8585c4397c5a70185b69b4d"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/qr.ts",
+      "from": "src/lib/studio/kernel/generators/qr.ts",
+      "sha256": "522127c1ac474dfde39bc3df2778824e7e5035b38250b53fbfdaa01befd4f05c"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/sign.ts",
+      "from": "src/lib/studio/kernel/generators/sign.ts",
+      "sha256": "f392462d1737de03affe2c67aaf3c7d73978aeedc8c4c4e070f835f35163a31c"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/vase.ts",
+      "from": "src/lib/studio/kernel/generators/vase.ts",
+      "sha256": "bec2fb9eb1e83479910797c33d6888e45517fda0404ffe2546e6d1a42f64251b"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/generators/warp.ts",
+      "from": "src/lib/studio/kernel/generators/warp.ts",
+      "sha256": "c093a5471acbc2507b2683d4239cdc80107fdebeb5841717b080da20675d2a32"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/holes.ts",
+      "from": "src/lib/studio/kernel/holes.ts",
+      "sha256": "9bc67372ccf94fafcea67087b7620626a27a3f6ccd2a881b5d732b4609693797"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/limits.ts",
+      "from": "src/lib/studio/kernel/limits.ts",
+      "sha256": "fbd316e372c0e5de67c5f7a2d2308fb3a952ddb36d979e0b1dce16af61deb3f5"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/manifold.ts",
+      "from": "src/lib/studio/kernel/manifold.ts",
+      "sha256": "2ef2758479250e734b67b067a10380b4a636aacfcf411b882e406fbb2d6cd7f8"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/ops.ts",
+      "from": "src/lib/studio/kernel/ops.ts",
+      "sha256": "925bfb6bfab86f8c068e1680f2be475e86c764153afafb3de57b2bcdbccae580"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/protocol.ts",
+      "from": "src/lib/studio/kernel/protocol.ts",
+      "sha256": "aac8882f513faed599d68d71564fce9bc0b103d5ef7b03ce1e42fe1b8ca9ea93"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/script.ts",
+      "from": "stub for src/lib/studio/kernel/script.ts",
+      "sha256": "152d765064022f2b6af731de56179e62068c337a2dfe54abef6174a66f8ce19f"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/threemf-lite.ts",
+      "from": "src/lib/studio/kernel/threemf-lite.ts",
+      "sha256": "eb0f9a0a9ac11603834ac1910cb796caddd50bb6359c2760ab63fc8457345d67"
+    },
+    {
+      "path": "kernel/lib/studio/kernel/types.ts",
+      "from": "src/lib/studio/kernel/types.ts",
+      "sha256": "0a9f81c735c704de2dfc3dadee6174c9f83385bc45bc6117e14dcd91cc594561"
+    },
+    {
+      "path": "kernel/lib/studio/machine-list.ts",
+      "from": "src/lib/studio/machine-list.ts",
+      "sha256": "5aae20d5ba4dd0a2b9588055eda2b64f5585fdf38a7f3c54d06e73b0588e35c3"
+    },
+    {
+      "path": "kernel/lib/studio/model.ts",
+      "from": "src/lib/studio/model.ts",
+      "sha256": "52f2c9538e10c9cd1fc5e33082b89bf7de9238b9b7695288a1f733fd43bec57a"
+    },
+    {
+      "path": "kernel/lib/studio/text.ts",
+      "from": "src/lib/studio/text.ts",
+      "sha256": "18e5229b6490209586035b855f05d7248f7f1c6319b76e5bfdb68f98599d8671"
+    },
+    {
+      "path": "kernel/lib/studio/transform.ts",
+      "from": "src/lib/studio/transform.ts",
+      "sha256": "15c26cb6ad4df5232e2f88a116c24ab4b535f09bd59c11254fe92c3586be1521"
+    },
+    {
+      "path": "kernel/lib/threemf.ts",
+      "from": "src/lib/threemf.ts",
+      "sha256": "09c4b22f43079a5693dbe7e1be6f0ce4827050192302d9374bbaccbd97f48328"
+    },
+    {
+      "path": "kernel/lib/vector.ts",
+      "from": "src/lib/vector.ts",
+      "sha256": "3d7464d1808a1b30ae7c52685536dfed5f490b1d74fc98a3e21692656a6ead4a"
+    }
+  ]
+}

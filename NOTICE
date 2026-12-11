@@ -1,0 +1,11 @@
+depthue
+Copyright 2026 FunnelSlayer LLC. Depthue is a brand of FunnelSlayer LLC.
+
+This package bundles open source software under its own licences, listed with
+their full texts in dist/THIRD_PARTY_NOTICES.md. Among them:
+
+Manifold (manifold-3d), Copyright 2022-2025 The Manifold Authors, Apache License 2.0.
+https://github.com/elalish/manifold
+
+The fonts in dist/fonts are under the SIL Open Font License 1.1; each folder
+holds its OFL.txt.
